@@ -1,2 +1,2 @@
-# fieldmancer-core-back
-Core backend of fieldmancer solution
+# shieldmancer-back
+Backend of Shieldmancer solution
